@@ -1,0 +1,152 @@
+ENTERPRISE SECURITY INCIDENT RESPONSE PLAYBOOK
+Document ID: SEC-2024-IRP-003
+Classification: Restricted
+Version: 4.1
+Last Modified: 2024-11-01
+Owner: Information Security Team
+Approved By: Chief Information Security Officer
+
+=============================================================================
+1. OVERVIEW AND PURPOSE
+=============================================================================
+
+This playbook defines the structured response procedures for security
+incidents affecting Enterprise Holdings Inc. systems, data, and operations.
+All personnel with access to company systems are required to follow these
+procedures upon detection of a potential security incident.
+
+Incident Severity Levels:
+  P1 - CRITICAL: Active breach, data exfiltration, ransomware, system outage
+  P2 - HIGH:     Unauthorized access attempt, malware detection, DDoS
+  P3 - MEDIUM:   Policy violation, suspicious activity, failed intrusion
+  P4 - LOW:      Vulnerability disclosure, phishing attempt (isolated)
+
+=============================================================================
+2. DETECTION AND INITIAL TRIAGE (0-15 MINUTES)
+=============================================================================
+
+2.1 DETECTION SOURCES
+  Incidents may be detected through:
+    - SIEM alerts (Splunk Enterprise Security)
+    - EDR platform alerts (CrowdStrike Falcon)
+    - Cloud security alerts (AWS GuardDuty, Azure Defender)
+    - Employee reports via security@enterpriseholdings.com
+    - Bug bounty submissions via HackerOne
+    - Threat intelligence feeds (Recorded Future, ISAC sharing)
+    - External notifications (CERT, law enforcement, vendor)
+
+2.2 INITIAL TRIAGE CHECKLIST
+  Within 15 minutes of detection:
+    [ ] Assign incident severity (P1-P4) using classification matrix
+    [ ] Notify on-call Security Incident Commander (PagerDuty rotation)
+    [ ] Create incident ticket in ServiceNow (template: INC-SECURITY)
+    [ ] Activate Slack incident channel: #incident-YYYY-MM-DD-NNN
+    [ ] Begin incident timeline documentation (Google Doc template)
+    [ ] Preserve evidence — DO NOT reboot affected systems
+
+2.3 ESCALATION MATRIX
+  P4 (LOW):     Security Analyst on duty → resolve within 5 business days
+  P3 (MEDIUM):  Security Engineer → notify Security Manager within 2 hours
+  P2 (HIGH):    Incident Commander → notify CISO within 30 minutes
+  P1 (CRITICAL): Incident Commander → notify CISO + CTO + CEO within 15 minutes
+
+=============================================================================
+3. CONTAINMENT PROCEDURES
+=============================================================================
+
+3.1 NETWORK ISOLATION (P1/P2)
+  If a system is confirmed compromised:
+    1. Isolate host from network using CrowdStrike Network Containment
+    2. Block C2 IP/domains at perimeter firewall (Palo Alto NGFW)
+    3. Revoke all active sessions for affected user accounts (Okta)
+    4. Rotate all secrets associated with compromised systems (Vault)
+    5. Enable enhanced logging on adjacent systems (30-day retention)
+
+3.2 ACCOUNT TAKEOVER RESPONSE
+  For compromised user credentials:
+    1. Immediately disable affected Okta account
+    2. Invalidate all active OAuth tokens and sessions
+    3. Reset all SSO-connected application credentials
+    4. Require MFA re-enrollment on fresh device
+    5. Review last 90 days of access logs for lateral movement
+    6. Notify affected user and their manager within 1 hour
+
+3.3 DATA EXFILTRATION RESPONSE
+  If data exfiltration is suspected:
+    1. Engage Legal and Privacy teams immediately
+    2. Initiate DLP forensics review (Microsoft Purview)
+    3. Preserve all egress logs for forensic analysis
+    4. Assess GDPR/CCPA breach notification obligations (72-hour clock starts)
+    5. DO NOT communicate breach externally until Legal approves
+
+=============================================================================
+4. ERADICATION AND RECOVERY
+=============================================================================
+
+4.1 MALWARE ERADICATION
+  - Deploy CrowdStrike Real Time Response for remote remediation
+  - Reimage affected systems from known-good backup (not snapshot)
+  - Verify clean state with IOC scan before reconnecting to network
+  - Apply all pending security patches before re-deployment
+  - Reset all credentials that touched affected systems
+
+4.2 SYSTEM RECOVERY SEQUENCE
+  Recovery order (P1 incidents):
+    Priority 1: Payment processing systems (revenue impact)
+    Priority 2: Customer-facing APIs (SLA impact)
+    Priority 3: Authentication systems (access impact)
+    Priority 4: Internal productivity systems
+    Priority 5: Development and staging environments
+
+4.3 RECOVERY TIME OBJECTIVES
+  P1 Incidents:
+    RTO (Recovery Time Objective):  4 hours for core systems
+    RPO (Recovery Point Objective): 15 minutes (continuous backup)
+
+=============================================================================
+5. REGULATORY NOTIFICATION REQUIREMENTS
+=============================================================================
+
+5.1 GDPR BREACH NOTIFICATION (EU DATA SUBJECTS)
+  Timeline: 72 hours from awareness of breach
+  Notify: Relevant EU supervisory authority (DPA)
+  Content required: Nature of breach, categories affected, approximate number
+  of data subjects, likely consequences, measures taken
+
+5.2 CCPA NOTIFICATION (CALIFORNIA RESIDENTS)
+  Timeline: Expedient notification, no specific deadline
+  Notify: California Attorney General if >500 CA residents affected
+  Trigger: Unauthorized access to unencrypted personal information
+
+5.3 SEC CYBERSECURITY DISCLOSURE (PUBLIC COMPANY OBLIGATION)
+  Timeline: 4 business days for material incidents (SEC Rule 10-K Item 1.05)
+  Notify: Disclose via Form 8-K
+  Assessment: Legal + Board Audit Committee determination of materiality
+
+=============================================================================
+6. POST-INCIDENT ACTIVITIES
+=============================================================================
+
+6.1 POST-INCIDENT REVIEW (PIR)
+  Required for all P1 and P2 incidents within 5 business days:
+    - Timeline reconstruction (minute-by-minute)
+    - Root cause analysis (5 Whys methodology)
+    - Detection gap analysis
+    - Response effectiveness review
+    - Corrective action items with owners and due dates
+
+6.2 LESSONS LEARNED DISTRIBUTION
+  PIR report shared with: CISO, CTO, Engineering leads, Legal
+  Sanitized version shared with: All engineering teams
+  Anonymized version submitted to: Industry ISAC (Information Sharing)
+
+=============================================================================
+7. CONTACTS AND RESOURCES
+=============================================================================
+
+Security Incident Hotline: +1-800-SEC-RITY (24/7)
+CISO Direct:               ciso@enterpriseholdings.com
+Security Team Slack:       #security-team
+Incident War Room:         security-warroom@enterpriseholdings.com
+External IR Firm:          CrowdStrike Services (retainer: IR-2024-CS-0047)
+Legal Emergency:           legal-emergency@enterpriseholdings.com

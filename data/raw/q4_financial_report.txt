@@ -1,0 +1,133 @@
+ENTERPRISE HOLDINGS INC.
+Q4 2024 FINANCIAL PERFORMANCE REPORT
+Document ID: FIN-2024-Q4-RPT-001
+Classification: Confidential
+Date: January 15, 2025
+Prepared By: Chief Financial Officer
+
+=============================================================================
+EXECUTIVE SUMMARY
+=============================================================================
+
+Enterprise Holdings Inc. delivered strong Q4 2024 results, exceeding revenue
+guidance by 8.3% and achieving record EBITDA margins of 34.2%. Full-year
+revenue reached $2.847 billion, representing 22.4% year-over-year growth.
+
+Key Q4 2024 Highlights:
+  - Total Revenue:        $847.3M   (+24.1% YoY, +6.2% QoQ)
+  - Gross Profit:         $542.3M   (64.0% gross margin, +180bps YoY)
+  - EBITDA:               $289.8M   (34.2% EBITDA margin)
+  - Net Income:           $198.4M   (+31.7% YoY)
+  - Free Cash Flow:       $234.1M   (27.6% FCF margin)
+  - ARR (SaaS):           $1.94B    (+38.2% YoY)
+  - NRR (Net Revenue Retention): 124%
+
+=============================================================================
+REVENUE BREAKDOWN BY SEGMENT
+=============================================================================
+
+SEGMENT                 Q4 2024     Q4 2023     YoY GROWTH
+────────────────────────────────────────────────────────────
+SaaS Subscriptions      $524.1M     $398.2M     +31.6%
+Professional Services   $187.4M     $163.7M     +14.5%
+Hardware & Licensing    $89.2M      $95.4M      -6.5%
+Maintenance & Support   $46.6M      $45.1M      +3.3%
+────────────────────────────────────────────────────────────
+TOTAL                   $847.3M     $702.4M     +20.6%
+
+REVENUE BY GEOGRAPHY:
+  North America:  $487.2M  (57.5%)  +19.8% YoY
+  Europe:         $213.4M  (25.2%)  +28.3% YoY
+  Asia Pacific:   $98.7M   (11.6%)  +31.4% YoY
+  Rest of World:  $48.0M   (5.7%)   +22.1% YoY
+
+=============================================================================
+2025 REVENUE FORECAST AND GUIDANCE
+=============================================================================
+
+Full Year 2025 Financial Guidance (issued January 15, 2025):
+
+  Total Revenue:      $3.42B - $3.51B   (+20% - +23% YoY)
+  Gross Margin:       64.5% - 65.5%     (+50 - 150bps expansion)
+  EBITDA Margin:      35.0% - 36.5%     (+80 - 230bps expansion)
+  Free Cash Flow:     $950M - $1.05B    (28% - 30% FCF margin)
+  ARR Target:         $2.65B            (+36.6% growth)
+
+Q1 2025 Guidance:
+  Revenue:            $790M - $810M     (+18% - +21% YoY)
+  EBITDA Margin:      33.5% - 34.5%
+
+Key Growth Drivers for 2025:
+  1. Enterprise AI product suite launch (Q2 2025, TAM: $47B)
+  2. European market expansion — 3 new country offices
+  3. Strategic acquisition integration (Velocity Analytics, closed Nov 2024)
+  4. Federal/Government vertical entry (FedRAMP authorization pending)
+  5. Platform ecosystem — 340 technology partners, growing to 500+
+
+=============================================================================
+COST STRUCTURE AND OPERATING LEVERAGE
+=============================================================================
+
+Q4 2024 Operating Expenses:
+  Cost of Revenue:           $305.0M   (36.0% of revenue)
+  Research & Development:    $127.1M   (15.0% of revenue)
+  Sales & Marketing:         $194.9M   (23.0% of revenue)
+  General & Administrative:  $50.8M    (6.0%  of revenue)
+  ──────────────────────────────────────────────────────
+  Total OpEx:                $677.8M   (80.0% of revenue)
+  Operating Income:          $169.5M   (20.0% operating margin)
+
+Headcount:
+  Total Employees:   12,847 (as of Dec 31, 2024)
+  New Hires Q4:      847
+  Attrition Rate:    8.2% annualized (below 9.5% industry average)
+  Revenue per FTE:   $263K (target: $280K by EOY 2025)
+
+=============================================================================
+BALANCE SHEET HIGHLIGHTS (December 31, 2024)
+=============================================================================
+
+  Cash & Equivalents:        $1.247B
+  Short-term Investments:    $438M
+  Total Liquid Assets:       $1.685B
+  Total Debt:                $892M (3.1x Net Debt/EBITDA)
+  Net Debt Position:         $793M favorable (cash > debt)
+  Deferred Revenue:          $687M (+41% YoY, strong forward visibility)
+  Days Sales Outstanding:    47 days (improved from 54 days Q4 2023)
+
+Share Buyback Program:
+  Authorized:  $500M (approved August 2024)
+  Completed:   $187M through Q4 2024 (3.2M shares at avg $58.47)
+  Remaining:   $313M available through August 2026
+
+=============================================================================
+RISK FACTORS AND MITIGATION
+=============================================================================
+
+1. MACROECONOMIC SENSITIVITY
+   Risk: Enterprise software spending contraction in recessionary environment
+   Mitigation: 124% NRR demonstrates strong customer retention; 67% of
+   revenue from multi-year contracts provides 18-month forward visibility.
+
+2. COMPETITIVE LANDSCAPE
+   Risk: Increased competition from hyperscaler AI products
+   Mitigation: Proprietary dataset advantages and deep vertical integrations
+   create 3-5 year competitive moat per customer analysis.
+
+3. FOREIGN EXCHANGE HEADWINDS
+   Risk: USD strength impacted Q4 revenue by ~$12M
+   Mitigation: Natural hedging through EUR-denominated costs in EU operations;
+   formal FX hedging program being evaluated for H1 2025.
+
+4. REGULATORY RISK
+   Risk: EU AI Act compliance requirements for AI product suite
+   Mitigation: Legal and compliance teams engaged; estimated $4.2M compliance
+   investment budgeted for 2025.
+
+=============================================================================
+CONTACT
+=============================================================================
+
+Investor Relations:  ir@enterpriseholdings.com
+CFO Office:          cfo-office@enterpriseholdings.com
+Media Inquiries:     press@enterpriseholdings.com

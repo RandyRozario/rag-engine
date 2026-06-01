@@ -1,0 +1,179 @@
+ENTERPRISE HOLDINGS INC.
+EMPLOYEE ONBOARDING HANDBOOK
+Document ID: HR-2024-ONB-001
+Classification: Internal
+Version: 6.3
+Last Modified: 2024-10-01
+Owner: People Operations
+Approved By: Chief People Officer
+
+=============================================================================
+WELCOME TO ENTERPRISE HOLDINGS
+=============================================================================
+
+Congratulations on joining Enterprise Holdings Inc. This handbook covers
+everything you need to know for your first 90 days. Your success is our
+priority — please reach out to your People Partner or manager at any time.
+
+Our Mission: To accelerate enterprise digital transformation through
+intelligent software that makes organizations faster, smarter, and more secure.
+
+Our Values:
+  1. Customer Obsession — our customers' success is our success
+  2. Move Fast, Stay Safe — velocity with security and compliance
+  3. Own It — take accountability for outcomes, not just actions
+  4. Build Together — diverse teams produce better outcomes
+  5. Think Long Term — decisions that compound over time
+
+=============================================================================
+SECTION 1: FIRST DAY CHECKLIST
+=============================================================================
+
+Before Arrival (IT will complete):
+  [ ] Laptop provisioned (MacBook Pro 14" M3 or Windows ThinkPad X1)
+  [ ] Okta account created and MFA enrolled
+  [ ] Slack workspace access granted
+  [ ] Email (Microsoft 365) configured
+  [ ] BambooHR profile created
+
+Day 1 Morning (9:00 AM - 12:00 PM):
+  [ ] Welcome meeting with your manager (60 min)
+  [ ] IT setup session — verify all access works (30 min)
+  [ ] Okta MFA setup on personal mobile device (mandatory)
+  [ ] Review and sign: Employee Confidentiality Agreement
+  [ ] Review and sign: Code of Conduct
+  [ ] Complete: Security Awareness Training (30 min, mandatory)
+  [ ] Complete: Anti-Harassment Training (45 min, mandatory)
+
+Day 1 Afternoon (1:00 PM - 5:00 PM):
+  [ ] Team introduction meeting
+  [ ] Review your 30/60/90 day plan with manager
+  [ ] Set up 1:1 recurring meetings with manager
+  [ ] Join relevant Slack channels (list provided by manager)
+  [ ] Read: Company All-Hands recording (most recent)
+
+=============================================================================
+SECTION 2: EMPLOYEE BENEFITS
+=============================================================================
+
+2.1 HEALTH INSURANCE
+  Medical: Cigna Choice Fund (HDHP) or Cigna Open Access Plus (PPO)
+    - HDHP: Company contributes $1,500/yr to HSA (individual), $3,000/yr (family)
+    - PPO: $500 individual deductible, $1,500 family deductible
+    - Coverage begins: First day of employment
+  Dental: Delta Dental PPO — 100% preventive, 80% basic, 50% major
+  Vision: VSP — $200 frame allowance, $150 contact lens allowance per year
+
+2.2 RETIREMENT
+  401(k): Vanguard platform
+    - Company match: 100% of first 4% contributed
+    - Match vesting: Immediate (100% vested from day 1)
+    - Employee contribution limit: $23,000/yr (2024 IRS limit)
+    - Enrollment: Complete within first 30 days via Vanguard portal
+
+2.3 EQUITY COMPENSATION
+  All full-time employees receive RSU (Restricted Stock Unit) grants:
+    - Standard grant: Based on level and role (see compensation bands)
+    - Vesting schedule: 4-year vest, 1-year cliff (25% at 12 months)
+    - Refresher grants: Annual performance review eligibility
+    - Grant acceptance: Must be completed within 30 days via Carta
+
+2.4 PAID TIME OFF
+  Vacation:   Unlimited PTO policy (recommended 15 days minimum per year)
+  Sick Leave: 10 days per year (separate from vacation, rolls over)
+  Parental Leave:
+    - Primary caregiver: 20 weeks fully paid
+    - Secondary caregiver: 10 weeks fully paid
+    - Adoptive/Foster parents: 20 weeks (primary) / 10 weeks (secondary)
+  Bereavement: 5 days (immediate family), 3 days (extended family)
+  Holidays: 12 company holidays + 2 floating holidays
+
+2.5 LEARNING AND DEVELOPMENT
+  Annual L&D Budget: $2,500 per employee
+    - Online courses: Coursera, Udemy, Pluralsight (company subscription)
+    - Conferences: 1 major conference per year (manager approval)
+    - Books: Unlimited via company Amazon Business account
+    - Certifications: Covered up to $3,000 per certification with manager approval
+  Internal Learning:
+    - Engineering Guild sessions: Every other Thursday, 12-1 PM
+    - Leadership Development Program (manager+ level): Quarterly cohorts
+    - Mentorship Program: 6-month pairings, enroll via Lattice
+
+2.6 ADDITIONAL BENEFITS
+  Remote Work Stipend:     $500 one-time home office setup allowance
+  Monthly Connectivity:    $75/month internet and phone reimbursement
+  Wellness:                $100/month wellness reimbursement (gym, apps, equipment)
+  Mental Health:           Lyra Health (10 free therapy sessions per year)
+  Commuter Benefits:       Pre-tax transit/parking up to $315/month
+  Life Insurance:          2x annual salary (company paid)
+  Disability:              Short-term (60% salary, 90 days) + Long-term (60% salary)
+  Employee Stock Purchase: ESPP — 15% discount on company stock, 6-month offering periods
+
+=============================================================================
+SECTION 3: TOOLS AND SYSTEMS ACCESS
+=============================================================================
+
+Core Tools (provisioned automatically):
+  - Slack:          Primary communication (install on phone + laptop)
+  - Notion:         Internal wiki and documentation
+  - Jira:           Project and issue tracking
+  - GitHub:         Code repository (engineering roles)
+  - Figma:          Design collaboration
+  - Salesforce:     CRM (customer-facing roles)
+  - Tableau:        Business intelligence and reporting
+  - Workday:        HR system (payroll, time off, performance)
+
+Access Request Process:
+  Additional access requires a ServiceNow ticket with manager approval.
+  Standard provisioning SLA: 2 business days.
+  Privileged access (production systems): requires Security approval + 5 days.
+
+=============================================================================
+SECTION 4: 30/60/90 DAY MILESTONES
+=============================================================================
+
+30-DAY GOALS:
+  - Complete all mandatory training (security, harassment, compliance)
+  - Meet all immediate team members and key cross-functional partners
+  - Understand the product — complete self-guided product tour
+  - Shadow 3 customer calls (customer-facing roles) or 3 sprint ceremonies
+  - Complete first deliverable (defined by manager)
+
+60-DAY GOALS:
+  - Independently contribute to team projects
+  - Identify one improvement opportunity in your area
+  - Present learnings to your team
+  - Complete performance self-assessment setup in Lattice
+  - Establish feedback rhythm with manager
+
+90-DAY GOALS:
+  - Deliver measurable impact in your role
+  - Have completed formal 90-day review with manager
+  - Be onboarding buddy ready for next new hire
+  - Set OKRs for next quarter
+
+=============================================================================
+SECTION 5: PERFORMANCE REVIEWS
+=============================================================================
+
+Review Cadence:
+  - Weekly: 1:1 with manager (30 min)
+  - Monthly: Team retrospective
+  - Quarterly: OKR check-in (formal)
+  - Semi-Annual: Calibrated performance review (June + December)
+  - Annual: Compensation review (December, effective January)
+
+Performance Ratings:
+  Exceeds Expectations:  Top 15% — eligible for above-market compensation adjustment
+  Meets Expectations:    Core majority — eligible for market-rate adjustment
+  Below Expectations:    Performance Improvement Plan (PIP) initiated
+
+=============================================================================
+CONTACT INFORMATION
+=============================================================================
+
+People Operations:  people@enterpriseholdings.com
+Benefits:           benefits@enterpriseholdings.com
+IT Helpdesk:        it-help@enterpriseholdings.com  |  Slack: #it-help
+Payroll:            payroll@enterpriseholdings.com
+Your People Partner: Assigned in BambooHR profile
